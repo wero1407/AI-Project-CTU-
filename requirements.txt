@@ -1,7 +1,7 @@
-numpy
-scipy
-pandas
-matplotlib
-scikit-learn
-jupyter
-seaborn
+numpy==2.3.5
+scipy==1.16.3
+pandas==3.0.1
+matplotlib==3.10.8
+scikit-learn==1.9.1
+seaborn==0.13.2
+jupyter==1.1.1
